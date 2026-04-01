@@ -1,0 +1,48 @@
+{
+  "emailValidation": {
+    "confidenceThreshold": 70,
+    "minimumSendingThreshold": 75,
+    "smtpTimeout": 5000,
+    "dnsTimeout": 3000,
+    "overallTimeout": 10000
+  },
+  "bounceRateMonitoring": {
+    "threshold": 0.01,
+    "emergencyThreshold": 0.05,
+    "enabled": true
+  },
+  "batchProcessing": {
+    "defaultBatchSize": 50,
+    "maxConcurrency": 5,
+    "delayBetweenRequests": 300
+  },
+  "monitoring": {
+    "enabled": true,
+    "saveMetricsInterval": 600000,
+    "alertThresholds": {
+      "bounceRate": {
+        "warning": 0.01,
+        "critical": 0.05,
+        "emergency": 0.1
+      },
+      "spamComplaints": {
+        "warning": 5,
+        "critical": 10,
+        "emergency": 20
+      },
+      "validationLatency": {
+        "warning": 5000,
+        "critical": 10000,
+        "emergency": 15000
+      }
+    }
+  },
+  "integration": {
+    "salesLinkEnabled": true,
+    "webhookEndpoints": {
+      "bounces": "/webhook/bounces",
+      "complaints": "/webhook/complaints",
+      "stats": "/webhook/stats"
+    }
+  }
+}

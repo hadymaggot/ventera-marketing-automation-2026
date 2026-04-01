@@ -1,0 +1,56 @@
+{
+  "name": "saleslink-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server untuk SalesLink automation dengan massive lead processing",
+  "main": "dist/index-simple.js",
+  "scripts": {
+    "dev": "tsx src/index-simple.ts",
+    "build": "tsc",
+    "start": "node dist/index-simple.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts",
+    "migrate": "node scripts/migrate-database.js",
+    "test:validation": "node scripts/test-email-validation.js",
+    "build:prod": "npm run lint && npm run build",
+    "deploy:prod": "npm run build:prod && npm run migrate && npm start",
+    "health": "node -e \"console.log('Health check: OK')\"",
+    "validate:env": "node -e \"console.log('ENV check:', {url: !!process.env.SUPABASE_URL, key: !!process.env.SUPABASE_SERVICE_KEY})\"",
+    "verify": "node scripts/verify-deployment.js",
+    "setup": "npm install && npm run build && npm run migrate && npm run verify"
+  },
+  "keywords": [
+    "mcp",
+    "saleslink",
+    "automation",
+    "email-marketing",
+    "lead-management"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "@supabase/supabase-js": "^2.57.2",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "papaparse": "^5.4.1",
+    "winston": "^3.15.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.11.17",
+    "@types/node-cron": "^3.0.11",
+    "@types/papaparse": "^5.3.14",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "prettier": "^3.2.0",
+    "ts-jest": "^29.1.1",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

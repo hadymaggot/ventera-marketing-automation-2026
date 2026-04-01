@@ -1,0 +1,1590 @@
+{
+  "workflow_name": "Ventera Email Automation",
+  "created_at": "2026-04-01T08:58:18.981745",
+  "status": "Ready for Execution",
+  "settings": {
+    "sender_email": "sales@kaskecil.info",
+    "sender_domain": "kaskecil.info",
+    "daily_limit": 20,
+    "retry_failed": true,
+    "track_opens": true,
+    "track_clicks": true,
+    "unsubscribe_handling": true
+  },
+  "campaigns": [
+    {
+      "name": "TalentRank - HR Automation",
+      "product": "TalentRank",
+      "prospects": [],
+      "priority": "High",
+      "target_count": 0
+    },
+    {
+      "name": "SalesMetriX - E-commerce Analytics",
+      "product": "SalesMetriX",
+      "prospects": [],
+      "priority": "High",
+      "target_count": 0
+    },
+    {
+      "name": "SalesLink - Sales Automation",
+      "product": "SalesLink",
+      "prospects": [],
+      "priority": "Medium",
+      "target_count": 0
+    },
+    {
+      "name": "General - AI Solutions",
+      "product": "General",
+      "prospects": [
+        {
+          "company_name": "Gojek",
+          "industry": "Super App/Tech Platform",
+          "contact_name": "HR Team",
+          "job_title": "Talent Acquisition",
+          "email": "careers@gojek.com",
+          "pain_points": "High volume hiring for tech expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Tokopedia",
+          "industry": "E-commerce",
+          "contact_name": "Talent Team",
+          "job_title": "Senior Talent Acquisition",
+          "email": "career@tokopedia.com",
+          "pain_points": "E-commerce growth requires talent scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Traveloka",
+          "industry": "Travel Tech",
+          "contact_name": "People Operations",
+          "job_title": "Talent Acquisition Lead",
+          "email": "talent@traveloka.com",
+          "pain_points": "Travel recovery post-COVID driving hiring",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Shopee Indonesia",
+          "industry": "E-commerce",
+          "contact_name": "Talent Acquisition",
+          "job_title": "Senior TA Manager",
+          "email": "careers@shopee.co.id",
+          "pain_points": "Rapid expansion in Indonesia",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Grab Indonesia",
+          "industry": "Ride-hailing/Fintech",
+          "contact_name": "People Team",
+          "job_title": "Talent Partner",
+          "email": "careers@grab.com",
+          "pain_points": "Super app expansion into fintech",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Halodoc",
+          "industry": "Health Tech",
+          "contact_name": "People & Culture",
+          "job_title": "Talent Acquisition Specialist",
+          "email": "hr@halodoc.com",
+          "pain_points": "Telemedicine growth post-pandemic",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Xendit",
+          "industry": "Fintech/Payments",
+          "contact_name": "People Team",
+          "job_title": "Senior Talent Acquisition",
+          "email": "talent@xendit.co",
+          "pain_points": "Payment infrastructure scaling rapidly",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Dana",
+          "industry": "Fintech",
+          "contact_name": "HR Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@dana.id",
+          "pain_points": "Digital wallet competition intensifying",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Stockbit",
+          "industry": "Fintech",
+          "contact_name": "People Operations",
+          "job_title": "Talent Acquisition Lead",
+          "email": "career@stockbit.com",
+          "pain_points": "Investment platform rapid user growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Flip",
+          "industry": "Fintech",
+          "contact_name": "People Team",
+          "job_title": "Senior TA Specialist",
+          "email": "team@flip.id",
+          "pain_points": "Money transfer disruption scaling fast",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Bibit",
+          "industry": "Fintech",
+          "contact_name": "Talent Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@bibit.id",
+          "pain_points": "Micro-investment platform expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Ruangguru",
+          "industry": "EdTech",
+          "contact_name": "People & Culture",
+          "job_title": "Senior Talent Partner",
+          "email": "career@ruangguru.com",
+          "pain_points": "Online education scaling post-pandemic",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Kata.ai",
+          "industry": "AI/Chatbot",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@kata.ai",
+          "pain_points": "Conversational AI platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Nodeflux",
+          "industry": "Computer Vision AI",
+          "contact_name": "HR Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "career@nodeflux.io",
+          "pain_points": "AI surveillance and analytics growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Prosa.ai",
+          "industry": "NLP/AI",
+          "contact_name": "People Team",
+          "job_title": "Senior Talent Specialist",
+          "email": "talent@prosa.ai",
+          "pain_points": "Indonesian NLP solutions in high demand",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Qontak",
+          "industry": "SaaS CRM",
+          "contact_name": "People Operations",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@qontak.com",
+          "pain_points": "Omnichannel customer service growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Moka",
+          "industry": "POS SaaS",
+          "contact_name": "Talent Team",
+          "job_title": "Senior TA Specialist",
+          "email": "career@mokapos.com",
+          "pain_points": "Point of sale solutions scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Jurnal",
+          "industry": "Accounting SaaS",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "team@jurnal.id",
+          "pain_points": "Cloud accounting software expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Sleekr",
+          "industry": "HR SaaS",
+          "contact_name": "People Operations",
+          "job_title": "Senior Talent Manager",
+          "email": "careers@sleekr.co",
+          "pain_points": "HR management platform growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "TalentDesk",
+          "industry": "HR Tech",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Specialist",
+          "email": "hiring@talentdesk.io",
+          "pain_points": "Talent management platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Warung Pintar",
+          "industry": "Retail Tech",
+          "contact_name": "People & Culture",
+          "job_title": "Senior Talent Partner",
+          "email": "career@warungpintar.co.id",
+          "pain_points": "Traditional retail digitization scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Shipper",
+          "industry": "Logistics Tech",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@shipper.id",
+          "pain_points": "Last-mile delivery platform growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "SiCepat",
+          "industry": "Logistics",
+          "contact_name": "HR Department",
+          "job_title": "Senior Talent Manager",
+          "email": "karir@sicepat.com",
+          "pain_points": "Express delivery massive expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "J&T Express",
+          "industry": "Logistics",
+          "contact_name": "HR Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "career@jet.co.id",
+          "pain_points": "Express delivery expansion across Indonesia",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "McKinsey & Company Indonesia",
+          "industry": "Management Consulting",
+          "contact_name": "Recruiting Team",
+          "job_title": "Senior Associate",
+          "email": "careers@mckinsey.com",
+          "pain_points": "Digital transformation consulting growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Boston Consulting Group Indonesia",
+          "industry": "Management Consulting",
+          "contact_name": "Recruiting",
+          "job_title": "Senior Consultant",
+          "email": "careers@bcg.com",
+          "pain_points": "Strategy and digital consulting expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Deloitte Indonesia",
+          "industry": "Professional Services",
+          "contact_name": "Talent Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@deloitte.com",
+          "pain_points": "Digital transformation services scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Blibli",
+          "industry": "E-commerce",
+          "contact_name": "People & Culture",
+          "job_title": "Senior Talent Partner",
+          "email": "career@blibli.com",
+          "pain_points": "E-commerce marketplace aggressive growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Lazada Indonesia",
+          "industry": "E-commerce",
+          "contact_name": "Talent Acquisition",
+          "job_title": "Senior TA Manager",
+          "email": "careers@lazada.co.id",
+          "pain_points": "Alibaba-backed marketplace scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Kredivo",
+          "industry": "Fintech",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@kredivo.com",
+          "pain_points": "Buy now pay later expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Ajaib",
+          "industry": "Investment Tech",
+          "contact_name": "People Operations",
+          "job_title": "Senior TA Manager",
+          "email": "careers@ajaib.co.id",
+          "pain_points": "Stock investment platform rapid growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Modalku",
+          "industry": "P2P Lending",
+          "contact_name": "HR Team",
+          "job_title": "Talent Acquisition Specialist",
+          "email": "career@modalku.co.id",
+          "pain_points": "SME financing platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Investree",
+          "industry": "P2P Lending",
+          "contact_name": "People Team",
+          "job_title": "Senior Talent Partner",
+          "email": "careers@investree.id",
+          "pain_points": "Invoice financing platform expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "OVO",
+          "industry": "Fintech",
+          "contact_name": "Talent Acquisition",
+          "job_title": "Senior TA Manager",
+          "email": "careers@ovo.id",
+          "pain_points": "Digital payments market leader",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Midtrans",
+          "industry": "Payment Gateway",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@midtrans.com",
+          "pain_points": "Payment processing rapid growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Bukalapak",
+          "industry": "E-commerce",
+          "contact_name": "People & Culture",
+          "job_title": "Senior Talent Manager",
+          "email": "karir@bukalapak.com",
+          "pain_points": "Marketplace expansion post-IPO",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "GDP Venture",
+          "industry": "VC/Startup Builder",
+          "contact_name": "People Operations",
+          "job_title": "Talent Lead",
+          "email": "careers@gdpventure.com",
+          "pain_points": "Startup building and venture scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Equip",
+          "industry": "Logistics SaaS",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@equip.id",
+          "pain_points": "Fleet management solutions scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Kargo",
+          "industry": "Logistics B2B",
+          "contact_name": "Talent Team",
+          "job_title": "Senior TA Specialist",
+          "email": "careers@kargo.tech",
+          "pain_points": "B2B logistics platform expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Wahyoo",
+          "industry": "F&B Tech",
+          "contact_name": "People & Culture",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@wahyoo.co.id",
+          "pain_points": "Warung digitization platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Yummy Corp",
+          "industry": "Cloud Kitchen",
+          "contact_name": "HR Team",
+          "job_title": "Senior Talent Manager",
+          "email": "career@yummy.co.id",
+          "pain_points": "Multi-brand cloud kitchen expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Fore Coffee",
+          "industry": "F&B Tech",
+          "contact_name": "People Operations",
+          "job_title": "Talent Partner",
+          "email": "careers@forecoffee.com",
+          "pain_points": "Tech-enabled coffee chain scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Kopi Kenangan",
+          "industry": "F&B Tech",
+          "contact_name": "People & Culture",
+          "job_title": "Senior TA Manager",
+          "email": "karir@kopikenangan.com",
+          "pain_points": "Coffee chain digitization scaling rapidly",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Majoo",
+          "industry": "POS Tech",
+          "contact_name": "Talent Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@majoo.id",
+          "pain_points": "All-in-one business platform growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "iReap",
+          "industry": "ERP SaaS",
+          "contact_name": "People Team",
+          "job_title": "Senior TA Specialist",
+          "email": "careers@ireap.com",
+          "pain_points": "Cloud ERP solutions scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "JD.ID",
+          "industry": "E-commerce",
+          "contact_name": "Talent Acquisition",
+          "job_title": "Senior TA Manager",
+          "email": "careers@jd.id",
+          "pain_points": "Chinese e-commerce expansion aggressive",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Mapclub",
+          "industry": "Location Tech",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@mapclub.com",
+          "pain_points": "Location intelligence platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Fazz Financial",
+          "industry": "Fintech",
+          "contact_name": "Talent Team",
+          "job_title": "Senior TA Specialist",
+          "email": "careers@fazz.com",
+          "pain_points": "B2B payments and banking solutions",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Jenius",
+          "industry": "Digital Banking",
+          "contact_name": "People & Culture",
+          "job_title": "Talent Partner",
+          "email": "careers@jenius.com",
+          "pain_points": "Digital banking platform expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Digibank",
+          "industry": "Digital Banking",
+          "contact_name": "Talent Acquisition",
+          "job_title": "Senior TA Manager",
+          "email": "careers@dbs.com",
+          "pain_points": "DBS digital banking expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "BCA Digital",
+          "industry": "Digital Banking",
+          "contact_name": "Digital HR",
+          "job_title": "Senior TA Manager",
+          "email": "careers@bcadigital.co.id",
+          "pain_points": "BCA digital transformation scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "CIMB Niaga Digital",
+          "industry": "Digital Banking",
+          "contact_name": "People & Culture",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@cimbniaga.co.id",
+          "pain_points": "Digital banking transformation project",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Prudential Indonesia",
+          "industry": "Insurance",
+          "contact_name": "Talent Team",
+          "job_title": "Senior TA Manager",
+          "email": "careers@prudential.co.id",
+          "pain_points": "Insurance digitization massive project",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Fincera",
+          "industry": "Fintech Lending",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@fincera.id",
+          "pain_points": "Supply chain financing platform",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Akseleran",
+          "industry": "P2P Lending",
+          "contact_name": "People Operations",
+          "job_title": "TA Specialist",
+          "email": "careers@akseleran.co.id",
+          "pain_points": "SME lending platform expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Crowde",
+          "industry": "Agritech Fintech",
+          "contact_name": "Team",
+          "job_title": "Talent Partner",
+          "email": "careers@crowde.co",
+          "pain_points": "Agricultural financing platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "TaniHub",
+          "industry": "Agritech",
+          "contact_name": "People Team",
+          "job_title": "Senior TA Manager",
+          "email": "careers@tanihub.com",
+          "pain_points": "Agricultural supply chain platform",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "eFishery",
+          "industry": "Aquaculture Tech",
+          "contact_name": "People & Culture",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@efishery.com",
+          "pain_points": "Aquaculture technology platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Koltiva",
+          "industry": "Supply Chain Tech",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@koltiva.com",
+          "pain_points": "Agricultural supply chain transparency",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Kudo",
+          "industry": "Agent Network",
+          "contact_name": "People Operations",
+          "job_title": "Senior TA Manager",
+          "email": "careers@kudo.co.id",
+          "pain_points": "Agent network platform expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "HappyFresh",
+          "industry": "Grocery Delivery",
+          "contact_name": "People & Culture",
+          "job_title": "Senior TA Manager",
+          "email": "careers@happyfresh.com",
+          "pain_points": "Grocery delivery platform regional scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "RedDoorz",
+          "industry": "Hospitality Tech",
+          "contact_name": "People Operations",
+          "job_title": "Senior Talent Manager",
+          "email": "careers@reddoorz.com",
+          "pain_points": "Budget hotel platform regional expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "KlikDokter",
+          "industry": "Health Tech",
+          "contact_name": "People Operations",
+          "job_title": "Senior TA Manager",
+          "email": "careers@klikdokter.com",
+          "pain_points": "Digital health platform expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "SehatQ",
+          "industry": "Health Tech",
+          "contact_name": "Talent Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@sehatq.com",
+          "pain_points": "Health marketplace platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "AloDokter",
+          "industry": "Health Tech",
+          "contact_name": "People & Culture",
+          "job_title": "Senior Talent Partner",
+          "email": "careers@alodokter.com",
+          "pain_points": "Doctor consultation platform growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "ProSehat",
+          "industry": "Health Tech",
+          "contact_name": "HR Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@prosehat.com",
+          "pain_points": "Health services marketplace expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Lifepack",
+          "industry": "Health Tech",
+          "contact_name": "People Team",
+          "job_title": "TA Specialist",
+          "email": "careers@lifepack.id",
+          "pain_points": "Pharmacy delivery platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Pahamify",
+          "industry": "EdTech",
+          "contact_name": "Talent Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@pahamify.com",
+          "pain_points": "Online learning platform growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Zenius",
+          "industry": "EdTech",
+          "contact_name": "People Operations",
+          "job_title": "Senior TA Manager",
+          "email": "careers@zenius.net",
+          "pain_points": "Educational technology platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Quipper",
+          "industry": "EdTech",
+          "contact_name": "People & Culture",
+          "job_title": "Talent Partner",
+          "email": "careers@quipper.com",
+          "pain_points": "Online learning platform expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Cakap",
+          "industry": "EdTech",
+          "contact_name": "Talent Team",
+          "job_title": "Senior TA Manager",
+          "email": "careers@cakap.com",
+          "pain_points": "Language learning platform expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Skill Academy",
+          "industry": "EdTech",
+          "contact_name": "People Operations",
+          "job_title": "TA Manager",
+          "email": "careers@skillacademy.com",
+          "pain_points": "Professional skills training platform",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "CoLearn",
+          "industry": "EdTech",
+          "contact_name": "People Team",
+          "job_title": "TA Lead",
+          "email": "careers@colearn.id",
+          "pain_points": "AI-powered learning platform",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Tokocrypto",
+          "industry": "Crypto Exchange",
+          "contact_name": "People Operations",
+          "job_title": "Senior TA Manager",
+          "email": "careers@tokocrypto.com",
+          "pain_points": "Crypto exchange platform rapid growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Indodax",
+          "industry": "Crypto Exchange",
+          "contact_name": "HR Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@indodax.com",
+          "pain_points": "Cryptocurrency exchange market leader",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Pintu",
+          "industry": "Crypto Platform",
+          "contact_name": "Talent Team",
+          "job_title": "TA Specialist",
+          "email": "careers@pintu.co.id",
+          "pain_points": "Crypto investment platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Rekeningku",
+          "industry": "Crypto Wallet",
+          "contact_name": "People Team",
+          "job_title": "Talent Manager",
+          "email": "careers@rekeningku.com",
+          "pain_points": "Crypto wallet and payment solutions",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "JULO",
+          "industry": "Fintech Lending",
+          "contact_name": "People Operations",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@julo.co.id",
+          "pain_points": "Digital lending platform scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Kreditas",
+          "industry": "Fintech Lending",
+          "contact_name": "HR Team",
+          "job_title": "TA Specialist",
+          "email": "careers@kreditas.id",
+          "pain_points": "SME lending platform expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "UangTeman",
+          "industry": "P2P Lending",
+          "contact_name": "Talent Team",
+          "job_title": "Senior TA Manager",
+          "email": "careers@uangteman.com",
+          "pain_points": "P2P lending platform growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Zalora Indonesia",
+          "industry": "Fashion E-commerce",
+          "contact_name": "People & Culture",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@zalora.co.id",
+          "pain_points": "Fashion e-commerce regional platform",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Sinarmas Digital",
+          "industry": "Fintech",
+          "contact_name": "Digital HR",
+          "job_title": "Senior Talent Manager",
+          "email": "careers@sinarmasdigital.com",
+          "pain_points": "Sinarmas Group digital transformation",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "BRI Digital",
+          "industry": "Digital Banking",
+          "contact_name": "People & Culture",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@bridigital.co.id",
+          "pain_points": "BRI digital transformation scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Bank Jago",
+          "industry": "Digital Banking",
+          "contact_name": "Talent Team",
+          "job_title": "Senior TA Manager",
+          "email": "careers@jago.com",
+          "pain_points": "Digital-first banking platform",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Superbank",
+          "industry": "Digital Banking",
+          "contact_name": "People Team",
+          "job_title": "TA Specialist",
+          "email": "careers@superbank.co.id",
+          "pain_points": "Digital banking platform development",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "DANA Business",
+          "industry": "B2B Fintech",
+          "contact_name": "Business Team",
+          "job_title": "TA Lead",
+          "email": "careers@danabisnis.id",
+          "pain_points": "Business payment solutions scaling",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Cashlez",
+          "industry": "Payment Gateway",
+          "contact_name": "People Operations",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@cashlez.com",
+          "pain_points": "Payment gateway solutions expansion",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Doku",
+          "industry": "Payment Gateway",
+          "contact_name": "HR Team",
+          "job_title": "Senior TA Manager",
+          "email": "careers@doku.com",
+          "pain_points": "Payment solutions platform growth",
+          "lead_score": "Hot",
+          "confidence_score": 0.8
+        },
+        {
+          "company_name": "Tiket.com",
+          "industry": "Travel",
+          "contact_name": "HR Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@tiket.com",
+          "pain_points": "Travel industry recovery driving growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Sociolla",
+          "industry": "Beauty E-commerce",
+          "contact_name": "People Operations",
+          "job_title": "Senior TA Specialist",
+          "email": "career@sociolla.com",
+          "pain_points": "Beauty e-commerce omnichannel scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Koinworks",
+          "industry": "Fintech P2P",
+          "contact_name": "Talent Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@koinworks.com",
+          "pain_points": "P2P lending platform expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Akulaku",
+          "industry": "Fintech",
+          "contact_name": "HR Department",
+          "job_title": "Senior Talent Partner",
+          "email": "careers@akulaku.com",
+          "pain_points": "Credit and payments regional expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "LinkAja",
+          "industry": "Fintech",
+          "contact_name": "People & Culture",
+          "job_title": "Talent Acquisition Lead",
+          "email": "karir@linkaja.id",
+          "pain_points": "State-owned digital payment expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Payfazz",
+          "industry": "Fintech",
+          "contact_name": "People Team",
+          "job_title": "Senior TA Manager",
+          "email": "careers@payfazz.com",
+          "pain_points": "Rural payment solutions scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Amartha",
+          "industry": "Fintech",
+          "contact_name": "HR Team",
+          "job_title": "Talent Acquisition Specialist",
+          "email": "career@amartha.com",
+          "pain_points": "Microfinance technology platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Pluang",
+          "industry": "Fintech",
+          "contact_name": "People Operations",
+          "job_title": "Talent Partner",
+          "email": "careers@pluang.com",
+          "pain_points": "Gold and crypto investment platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Sirclo",
+          "industry": "E-commerce SaaS",
+          "contact_name": "Talent Team",
+          "job_title": "Senior TA Specialist",
+          "email": "careers@sirclo.com",
+          "pain_points": "E-commerce enablement platform scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Bareksa",
+          "industry": "Mutual Funds",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@bareksa.com",
+          "pain_points": "Mutual fund marketplace expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Sayurbox",
+          "industry": "Fresh Grocery",
+          "contact_name": "HR Team",
+          "job_title": "Senior Talent Partner",
+          "email": "career@sayurbox.com",
+          "pain_points": "Fresh produce e-commerce scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "East Ventures",
+          "industry": "VC",
+          "contact_name": "Operations Team",
+          "job_title": "Senior Associate",
+          "email": "careers@east.vc",
+          "pain_points": "Early stage venture capital expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Anteraja",
+          "industry": "Logistics",
+          "contact_name": "HR Department",
+          "job_title": "Senior Talent Manager",
+          "email": "karir@anteraja.id",
+          "pain_points": "Postal digitization project scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Lion Parcel",
+          "industry": "Logistics",
+          "contact_name": "People & Culture",
+          "job_title": "Talent Acquisition Manager",
+          "email": "karir@lionparcel.com",
+          "pain_points": "Lion Group logistics expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Bhinneka",
+          "industry": "E-commerce B2B",
+          "contact_name": "HR Team",
+          "job_title": "Talent Partner",
+          "email": "careers@bhinneka.com",
+          "pain_points": "B2B e-commerce platform expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Ralali",
+          "industry": "B2B E-commerce",
+          "contact_name": "People Team",
+          "job_title": "Senior TA Specialist",
+          "email": "careers@ralali.com",
+          "pain_points": "B2B wholesale marketplace scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Chatime",
+          "industry": "F&B Franchise",
+          "contact_name": "Operations Team",
+          "job_title": "Talent Manager",
+          "email": "careers@chatime.co.id",
+          "pain_points": "Bubble tea franchise rapid expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "PwC Indonesia",
+          "industry": "Professional Services",
+          "contact_name": "Talent Team",
+          "job_title": "Senior TA Manager",
+          "email": "careers@pwc.com",
+          "pain_points": "Digital audit and consulting expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "EY Indonesia",
+          "industry": "Professional Services",
+          "contact_name": "People Advisory",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@ey.com",
+          "pain_points": "Digital transformation advisory scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Skystar Ventures",
+          "industry": "VC",
+          "contact_name": "Operations",
+          "job_title": "Investment Associate",
+          "email": "careers@skystar.capital",
+          "pain_points": "B2B SaaS focused VC expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Intudo Ventures",
+          "industry": "VC",
+          "contact_name": "Team",
+          "job_title": "Senior Associate",
+          "email": "careers@intudo.io",
+          "pain_points": "B2B enterprise VC growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Mandiri Sekuritas",
+          "industry": "Financial Services",
+          "contact_name": "HR Department",
+          "job_title": "Talent Manager",
+          "email": "career@mandiri-sekuritas.co.id",
+          "pain_points": "Securities trading platform digitization",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "KEB Hana Bank Indonesia",
+          "industry": "Banking",
+          "contact_name": "HR Team",
+          "job_title": "Talent Manager",
+          "email": "careers@kebhana.co.id",
+          "pain_points": "Korean banking digitization in Indonesia",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Allianz Indonesia",
+          "industry": "Insurance",
+          "contact_name": "HR Department",
+          "job_title": "Senior Talent Partner",
+          "email": "karir@allianz.co.id",
+          "pain_points": "Insurance digitization transformation",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "AXA Mandiri",
+          "industry": "Insurance",
+          "contact_name": "People & Culture",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@axa-mandiri.co.id",
+          "pain_points": "Insurance technology modernization",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Great Eastern Indonesia",
+          "industry": "Insurance",
+          "contact_name": "HR Department",
+          "job_title": "Talent Partner",
+          "email": "karir@greateastern.co.id",
+          "pain_points": "Insurance digital transformation scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Zurich Insurance Indonesia",
+          "industry": "Insurance",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Specialist",
+          "email": "careers@zurich.co.id",
+          "pain_points": "Insurance technology modernization project",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Sequis",
+          "industry": "Insurance",
+          "contact_name": "HR Team",
+          "job_title": "Senior Talent Manager",
+          "email": "karir@sequis.co.id",
+          "pain_points": "Insurance digitization transformation",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "KoinP2P",
+          "industry": "P2P Lending",
+          "contact_name": "HR Team",
+          "job_title": "Talent Manager",
+          "email": "careers@koinp2p.com",
+          "pain_points": "P2P lending platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "iGrow",
+          "industry": "Agritech Investment",
+          "contact_name": "Operations",
+          "job_title": "Talent Specialist",
+          "email": "careers@igrow.asia",
+          "pain_points": "Agricultural investment platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "HARA",
+          "industry": "Agritech Data",
+          "contact_name": "Team",
+          "job_title": "Senior Associate",
+          "email": "careers@haratoken.io",
+          "pain_points": "Agricultural data platform expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "8villages",
+          "industry": "Agritech",
+          "contact_name": "HR Team",
+          "job_title": "Talent Partner",
+          "email": "careers@8villages.com",
+          "pain_points": "Agricultural community platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Sorabel",
+          "industry": "Fashion E-commerce",
+          "contact_name": "Talent Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@sorabel.com",
+          "pain_points": "Fashion e-commerce platform scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "FashionValet",
+          "industry": "Fashion E-commerce",
+          "contact_name": "People Team",
+          "job_title": "TA Specialist",
+          "email": "careers@fashionvalet.com",
+          "pain_points": "Fashion e-commerce regional expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Honestbee",
+          "industry": "Grocery Delivery",
+          "contact_name": "HR Team",
+          "job_title": "Talent Partner",
+          "email": "careers@honestbee.com",
+          "pain_points": "Grocery delivery concierge services",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Airy",
+          "industry": "Hospitality Tech",
+          "contact_name": "Talent Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@airyrooms.com",
+          "pain_points": "Budget accommodation platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "ZenRooms",
+          "industry": "Hospitality Tech",
+          "contact_name": "People Team",
+          "job_title": "TA Specialist",
+          "email": "careers@zenrooms.com",
+          "pain_points": "Boutique hotel platform expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Pegipegi",
+          "industry": "Travel Tech",
+          "contact_name": "HR Department",
+          "job_title": "Senior Talent Partner",
+          "email": "careers@pegipegi.com",
+          "pain_points": "Online travel agency platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Reservasi",
+          "industry": "Travel Tech",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Manager",
+          "email": "careers@reservasi.com",
+          "pain_points": "Travel reservation platform expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "MyTrip",
+          "industry": "Travel Tech",
+          "contact_name": "Talent Team",
+          "job_title": "TA Lead",
+          "email": "careers@mytrip.co.id",
+          "pain_points": "Corporate travel management platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Nusatrip",
+          "industry": "Travel Tech",
+          "contact_name": "HR Team",
+          "job_title": "Talent Manager",
+          "email": "careers@nusatrip.com",
+          "pain_points": "Flight booking platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "GueSehat",
+          "industry": "Health Tech",
+          "contact_name": "Team",
+          "job_title": "Talent Manager",
+          "email": "careers@guesehat.com",
+          "pain_points": "Health information platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Dokter.id",
+          "industry": "Health Tech",
+          "contact_name": "People Team",
+          "job_title": "TA Lead",
+          "email": "careers@dokter.id",
+          "pain_points": "Doctor booking platform expansion",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Harukaedu",
+          "industry": "EdTech",
+          "contact_name": "HR Team",
+          "job_title": "TA Specialist",
+          "email": "careers@harukaedu.com",
+          "pain_points": "Educational content platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "English First Digital",
+          "industry": "EdTech",
+          "contact_name": "People Team",
+          "job_title": "Talent Acquisition Lead",
+          "email": "careers@ef.co.id",
+          "pain_points": "English learning digitization scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Wall Street English",
+          "industry": "EdTech",
+          "contact_name": "HR Department",
+          "job_title": "Senior Talent Partner",
+          "email": "careers@wallstreetenglish.co.id",
+          "pain_points": "English learning platform digitization",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Arkademi",
+          "industry": "EdTech",
+          "contact_name": "Team",
+          "job_title": "Talent Specialist",
+          "email": "careers@arkademi.com",
+          "pain_points": "Professional development platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Smarteye",
+          "industry": "EdTech",
+          "contact_name": "HR Team",
+          "job_title": "Talent Manager",
+          "email": "careers@smarteye.id",
+          "pain_points": "Smart learning solutions platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "LingoAce",
+          "industry": "EdTech",
+          "contact_name": "Talent Team",
+          "job_title": "TA Specialist",
+          "email": "careers@lingoace.com",
+          "pain_points": "Chinese language learning platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Sekolahmu",
+          "industry": "EdTech",
+          "contact_name": "Team",
+          "job_title": "Talent Partner",
+          "email": "careers@sekolahmu.com",
+          "pain_points": "Vocational education platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "KitaBelajar",
+          "industry": "EdTech",
+          "contact_name": "People Team",
+          "job_title": "TA Manager",
+          "email": "careers@kitabelajar.com",
+          "pain_points": "Online learning community platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Zipmex",
+          "industry": "Crypto Exchange",
+          "contact_name": "People & Culture",
+          "job_title": "Senior TA Manager",
+          "email": "careers@zipmex.com",
+          "pain_points": "Digital asset trading platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Triv",
+          "industry": "Crypto Investment",
+          "contact_name": "Team",
+          "job_title": "TA Lead",
+          "email": "careers@triv.co.id",
+          "pain_points": "Crypto investment advisory platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Awantunai",
+          "industry": "P2P Lending",
+          "contact_name": "People Team",
+          "job_title": "Talent Partner",
+          "email": "careers@awantunai.co.id",
+          "pain_points": "Islamic P2P lending platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Gradana",
+          "industry": "Wealth Management",
+          "contact_name": "Team",
+          "job_title": "TA Manager",
+          "email": "careers@gradana.com",
+          "pain_points": "Digital wealth management platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Tanamduit",
+          "industry": "Investment Platform",
+          "contact_name": "People Team",
+          "job_title": "Talent Specialist",
+          "email": "careers@tanamduit.com",
+          "pain_points": "Micro-investment platform growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Ricis Official",
+          "industry": "Fashion E-commerce",
+          "contact_name": "HR Team",
+          "job_title": "TA Lead",
+          "email": "careers@ricisofficial.com",
+          "pain_points": "Hijab fashion e-commerce scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Hijup",
+          "industry": "Fashion E-commerce",
+          "contact_name": "People Operations",
+          "job_title": "Talent Manager",
+          "email": "careers@hijup.com",
+          "pain_points": "Modest fashion e-commerce platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Berrybenka",
+          "industry": "Fashion E-commerce",
+          "contact_name": "Talent Team",
+          "job_title": "Senior TA Manager",
+          "email": "careers@berrybenka.com",
+          "pain_points": "Fashion e-commerce marketplace growth",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "MatahariMall",
+          "industry": "E-commerce",
+          "contact_name": "HR Department",
+          "job_title": "Senior TA Manager",
+          "email": "careers@mataharimall.com",
+          "pain_points": "Department store e-commerce platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "MAP Active",
+          "industry": "Retail Tech",
+          "contact_name": "People Team",
+          "job_title": "Talent Partner",
+          "email": "careers@mapactive.com",
+          "pain_points": "Sports retail digitization platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Paymi",
+          "industry": "Digital Payments",
+          "contact_name": "HR Team",
+          "job_title": "Talent Manager",
+          "email": "careers@paymi.id",
+          "pain_points": "Digital payment solutions platform",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        },
+        {
+          "company_name": "Faspay",
+          "industry": "Payment Gateway",
+          "contact_name": "Talent Team",
+          "job_title": "TA Specialist",
+          "email": "careers@faspay.co.id",
+          "pain_points": "Payment gateway technology scaling",
+          "lead_score": "Warm",
+          "confidence_score": 0.6
+        }
+      ],
+      "priority": "Medium",
+      "target_count": 151
+    }
+  ],
+  "analytics": {
+    "total_prospects": 151,
+    "verified_emails": 0,
+    "campaigns_created": 4,
+    "emails_scheduled": 151,
+    "conversion_rate": 0,
+    "daily_limits": {
+      "current": 20,
+      "planned": 50,
+      "max_safe": 100
+    }
+  },
+  "safety_measures": {
+    "bounce_rate_threshold": 0.02,
+    "complaint_threshold": 0.001,
+    "daily_limit_enforcement": true,
+    "domain_reputation_monitoring": true
+  },
+  "follow_up_sequences": [
+    {
+      "day": 3,
+      "condition": "no_open",
+      "action": "send_follow_up_1"
+    },
+    {
+      "day": 7,
+      "condition": "no_response",
+      "action": "send_follow_up_2"
+    },
+    {
+      "day": 14,
+      "condition": "no_engagement",
+      "action": "mark_cold"
+    }
+  ]
+}

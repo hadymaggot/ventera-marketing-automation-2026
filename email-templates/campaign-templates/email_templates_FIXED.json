@@ -1,0 +1,38 @@
+{
+  "talentrank": {
+    "subject_lines": [
+      "{company_name} manual CV screening 40+ jam/posisi?",
+      "{company_name} hiring bottleneck - 15-min solution?",
+      "HR {company_name}: Cut 80% CV screening time",
+      "{company_name} recruitment efficiency - Quick demo?"
+    ],
+    "body": "Hi {first_name},\n\nSaya notice {company_name} sedang hiring - HR team pasti overwhelmed dengan CV screening.\n\nQuick question: Berapa jam seminggu tim HR habiskan untuk manual screening?\n\nTalentRank AI bisa cut 80% screening time dengan Indonesia-trained algorithm.\n\nWorth 15-minute demo?\n\nBest,\nAde Pamungkas\nDigital Sales Marketer - HR Solutions\n\n📧 ade@talentrank.id\n📱 085647486700\n🌐 talentrank.id\n\n🎯 CV Scanner & Resume Screener AI Terdepan Indonesia",
+    "from_email": "team@talentrank.id",
+    "from_name": "Ade Pamungkas",
+    "reply_to": "ade@talentrank.id"
+  },
+  "kaskecil": {
+    "subject_lines": [
+      "{company_name} cashflow visibility issue?",
+      "UMKM {company_name}: Track uang masuk/keluar real-time?",
+      "{company_name} butuh financial clarity?",
+      "Real-time cashflow monitoring - {company_name}"
+    ],
+    "body": "Hi {first_name},\n\nSaya lihat {company_name} growing pesat. Pasti challenging track cashflow dengan manual spreadsheet.\n\nQuick check: Tim finance {company_name} masih pakai Excel untuk monitor uang masuk/keluar?\n\nKasKecil bisa provide real-time cashflow visibility dengan simple dashboard.\n\nInterested 10-minute walkthrough?\n\nBest regards,\nAde Pamungkas\nDigital Sales Marketer - Financial Solutions\n\n📧 ade@kaskecil.info\n📱 085647486700\n🌐 kaskecil.info\n\n💰 Financial Dashboard Terpercaya UMKM Indonesia",
+    "from_email": "ade@kaskecil.info", 
+    "from_name": "Ade Pamungkas",
+    "reply_to": "ade@kaskecil.info"
+  },
+  "salesmetrix": {
+    "subject_lines": [
+      "{company_name} sales performance tracking?",
+      "Sales team {company_name} - Real-time metrics?",
+      "{company_name}: Monitor sales KPI otomatis?",
+      "Sales dashboard untuk {company_name} growth"
+    ],
+    "body": "Hi {first_name},\n\nMelihat {company_name} rapid expansion, sales team pasti butuh better performance tracking.\n\nCurrent challenge: Manual sales reporting eating up valuable selling time?\n\nSalesMetriX provide real-time sales dashboard dengan automated KPI tracking.\n\nWorth quick 15-minute demo?\n\nBest regards,\nAde Pamungkas\nDigital Sales Marketer - Sales Solutions\n\n📧 ade@salesmetrix.id\n📱 085647486700\n🌐 salesmetrix.id\n\n📊 Sales Performance Dashboard #1 Indonesia",
+    "from_email": "team@salesmetrix.id",
+    "from_name": "Ade Pamungkas", 
+    "reply_to": "ade@salesmetrix.id"
+  }
+}

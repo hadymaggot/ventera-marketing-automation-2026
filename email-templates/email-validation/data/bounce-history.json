@@ -1,0 +1,10 @@
+{
+  "test@example.com": {
+    "bounceCount": 1,
+    "softBounces": 1,
+    "hardBounces": 0,
+    "permanentBounce": false,
+    "lastBounce": "2026-04-01T03:31:51.859Z",
+    "firstBounce": "2026-04-01T03:31:51.859Z"
+  }
+}

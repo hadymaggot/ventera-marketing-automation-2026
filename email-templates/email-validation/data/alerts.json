@@ -1,0 +1,21 @@
+{
+  "alerts": [
+    {
+      "metric": "validationLatency",
+      "level": "warning",
+      "value": 8018,
+      "threshold": 5000,
+      "timestamp": "2026-04-01T03:34:53.030Z",
+      "message": "Validation latency 8018ms exceeds warning threshold (5000ms)"
+    },
+    {
+      "metric": "validationFailures",
+      "level": "emergency",
+      "value": 0.5,
+      "threshold": 0.2,
+      "timestamp": "2026-04-01T03:34:53.031Z",
+      "message": "Validation failure rate 50.00% exceeds emergency threshold (20%)"
+    }
+  ],
+  "lastUpdated": "2026-04-01T03:34:53.031Z"
+}

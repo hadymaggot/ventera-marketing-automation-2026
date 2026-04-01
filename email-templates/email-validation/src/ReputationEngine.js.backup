@@ -1,0 +1,406 @@
+const fs = require('fs').promises;
+const path = require('path');
+
+class ReputationEngine {
+    constructor(options = {}) {
+        this.dataPath = options.dataPath || path.join(__dirname, '../data');
+        this.blacklistFile = path.join(this.dataPath, 'blacklist.json');
+        this.bounceHistoryFile = path.join(this.dataPath, 'bounce-history.json');
+        this.spamComplaintsFile = path.join(this.dataPath, 'spam-complaints.json');
+        this.domainReputationFile = path.join(this.dataPath, 'domain-reputation.json');
+        
+        // In-memory caches
+        this.blacklist = new Set();
+        this.bounceHistory = new Map();
+        this.spamComplaints = new Map();
+        this.domainReputation = new Map();
+        
+        this.loadReputationData();
+    }
+
+    async loadReputationData() {
+        try {
+            // Ensure data directory exists
+            await fs.mkdir(this.dataPath, { recursive: true });
+
+            // Load blacklist
+            try {
+                const blacklistData = await fs.readFile(this.blacklistFile, 'utf8');
+                const blacklistArray = JSON.parse(blacklistData);
+                this.blacklist = new Set(blacklistArray);
+                console.log(`Loaded ${this.blacklist.size} blacklisted emails`);
+            } catch (error) {
+                console.log('No existing blacklist found, starting fresh');
+                await this.saveBlacklist();
+            }
+
+            // Load bounce history
+            try {
+                const bounceData = await fs.readFile(this.bounceHistoryFile, 'utf8');
+                const bounceObj = JSON.parse(bounceData);
+                this.bounceHistory = new Map(Object.entries(bounceObj));
+                console.log(`Loaded ${this.bounceHistory.size} bounce records`);
+            } catch (error) {
+                console.log('No existing bounce history found, starting fresh');
+                await this.saveBounceHistory();
+            }
+
+            // Load spam complaints
+            try {
+                const spamData = await fs.readFile(this.spamComplaintsFile, 'utf8');
+                const spamObj = JSON.parse(spamData);
+                this.spamComplaints = new Map(Object.entries(spamObj));
+                console.log(`Loaded ${this.spamComplaints.size} spam complaint records`);
+            } catch (error) {
+                console.log('No existing spam complaints found, starting fresh');
+                await this.saveSpamComplaints();
+            }
+
+            // Load domain reputation
+            try {
+                const reputationData = await fs.readFile(this.domainReputationFile, 'utf8');
+                const reputationObj = JSON.parse(reputationData);
+                this.domainReputation = new Map(Object.entries(reputationObj).map(([k, v]) => [k, {
+                    ...v,
+                    lastUpdated: new Date(v.lastUpdated)
+                }]));
+                console.log(`Loaded ${this.domainReputation.size} domain reputation records`);
+            } catch (error) {
+                console.log('No existing domain reputation found, starting fresh');
+                await this.saveDomainReputation();
+            }
+
+        } catch (error) {
+            console.error('Failed to load reputation data:', error);
+        }
+    }
+
+    async checkReputation(email, domain) {
+        const result = {
+            blacklisted: false,
+            bounceHistory: null,
+            spamComplaints: 0,
+            domainReputation: null,
+            confidenceBoost: 0,
+            reasons: []
+        };
+
+        const emailLower = email.toLowerCase();
+        const domainLower = domain.toLowerCase();
+
+        // Check blacklist
+        if (this.blacklist.has(emailLower)) {
+            result.blacklisted = true;
+            result.reasons.push('Email in blacklist');
+            return result;
+        }
+
+        // Check bounce history
+        const bounceData = this.bounceHistory.get(emailLower);
+        if (bounceData) {
+            result.bounceHistory = bounceData;
+            
+            if (bounceData.permanentBounce) {
+                result.blacklisted = true;
+                result.reasons.push('Previous permanent bounce');
+                return result;
+            }
+
+            if (bounceData.bounceCount >= 3) {
+                result.confidenceBoost -= 20;
+                result.reasons.push(`Multiple bounces: ${bounceData.bounceCount}`);
+            } else if (bounceData.bounceCount >= 1) {
+                result.confidenceBoost -= 10;
+                result.reasons.push(`Previous bounces: ${bounceData.bounceCount}`);
+            }
+        }
+
+        // Check spam complaints
+        const spamCount = this.spamComplaints.get(emailLower);
+        if (spamCount) {
+            result.spamComplaints = spamCount.count;
+            
+            if (spamCount.count >= 2) {
+                result.blacklisted = true;
+                result.reasons.push(`Multiple spam complaints: ${spamCount.count}`);
+                return result;
+            } else {
+                result.confidenceBoost -= 15;
+                result.reasons.push('Previous spam complaint');
+            }
+        }
+
+        // Check domain reputation
+        const domainRep = this.domainReputation.get(domainLower);
+        if (domainRep) {
+            result.domainReputation = domainRep;
+            
+            if (domainRep.score < 30) {
+                result.confidenceBoost -= 25;
+                result.reasons.push(`Low domain reputation: ${domainRep.score}/100`);
+            } else if (domainRep.score < 50) {
+                result.confidenceBoost -= 15;
+                result.reasons.push(`Moderate domain reputation: ${domainRep.score}/100`);
+            } else if (domainRep.score > 80) {
+                result.confidenceBoost += 10;
+                result.reasons.push(`Good domain reputation: ${domainRep.score}/100`);
+            }
+
+            // Check domain-specific issues
+            if (domainRep.bounceRate > 5) {
+                result.confidenceBoost -= 20;
+                result.reasons.push(`High domain bounce rate: ${domainRep.bounceRate}%`);
+            }
+
+            if (domainRep.spamRate > 2) {
+                result.confidenceBoost -= 15;
+                result.reasons.push(`High domain spam rate: ${domainRep.spamRate}%`);
+            }
+        }
+
+        return result;
+    }
+
+    // Add email to blacklist
+    async addToBlacklist(email, reason = 'Manual addition') {
+        const emailLower = email.toLowerCase();
+        this.blacklist.add(emailLower);
+        
+        console.log(`Added to blacklist: ${emailLower} (${reason})`);
+        await this.saveBlacklist();
+        
+        // Also record in bounce history if it's a bounce-related blacklisting
+        if (reason.includes('bounce') || reason.includes('permanent')) {
+            await this.recordBounce(email, 'permanent');
+        }
+    }
+
+    // Record bounce event
+    async recordBounce(email, bounceType = 'soft') {
+        const emailLower = email.toLowerCase();
+        const existing = this.bounceHistory.get(emailLower) || {
+            bounceCount: 0,
+            softBounces: 0,
+            hardBounces: 0,
+            permanentBounce: false,
+            lastBounce: null,
+            firstBounce: null
+        };
+
+        existing.bounceCount++;
+        existing.lastBounce = new Date();
+        
+        if (!existing.firstBounce) {
+            existing.firstBounce = new Date();
+        }
+
+        switch (bounceType.toLowerCase()) {
+            case 'hard':
+            case 'permanent':
+                existing.hardBounces++;
+                existing.permanentBounce = true;
+                // Automatically add to blacklist
+                await this.addToBlacklist(email, `Permanent bounce - ${bounceType}`);
+                break;
+            case 'soft':
+            case 'temporary':
+                existing.softBounces++;
+                // After 3 soft bounces, consider it problematic
+                if (existing.softBounces >= 3) {
+                    existing.permanentBounce = true;
+                    await this.addToBlacklist(email, 'Multiple soft bounces');
+                }
+                break;
+        }
+
+        this.bounceHistory.set(emailLower, existing);
+        await this.saveBounceHistory();
+        
+        // Update domain reputation
+        const domain = emailLower.split('@')[1];
+        await this.updateDomainReputation(domain, 'bounce');
+        
+        console.log(`Recorded ${bounceType} bounce for: ${emailLower}`);
+    }
+
+    // Record spam complaint
+    async recordSpamComplaint(email) {
+        const emailLower = email.toLowerCase();
+        const existing = this.spamComplaints.get(emailLower) || {
+            count: 0,
+            firstComplaint: null,
+            lastComplaint: null
+        };
+
+        existing.count++;
+        existing.lastComplaint = new Date();
+        
+        if (!existing.firstComplaint) {
+            existing.firstComplaint = new Date();
+        }
+
+        this.spamComplaints.set(emailLower, existing);
+        await this.saveSpamComplaints();
+
+        // Automatically blacklist after 1 spam complaint for safety
+        await this.addToBlacklist(email, `Spam complaint #${existing.count}`);
+        
+        // Update domain reputation
+        const domain = emailLower.split('@')[1];
+        await this.updateDomainReputation(domain, 'spam');
+        
+        console.log(`Recorded spam complaint for: ${emailLower} (total: ${existing.count})`);
+    }
+
+    // Update domain reputation
+    async updateDomainReputation(domain, event) {
+        const domainLower = domain.toLowerCase();
+        const existing = this.domainReputation.get(domainLower) || {
+            score: 75, // Start with neutral score
+            totalEmails: 0,
+            bounces: 0,
+            spamComplaints: 0,
+            bounceRate: 0,
+            spamRate: 0,
+            lastUpdated: new Date(),
+            firstSeen: new Date()
+        };
+
+        existing.totalEmails++;
+        existing.lastUpdated = new Date();
+
+        switch (event) {
+            case 'bounce':
+                existing.bounces++;
+                existing.bounceRate = (existing.bounces / existing.totalEmails) * 100;
+                existing.score -= 5; // Penalize for bounces
+                break;
+            case 'spam':
+                existing.spamComplaints++;
+                existing.spamRate = (existing.spamComplaints / existing.totalEmails) * 100;
+                existing.score -= 10; // Penalize more for spam
+                break;
+            case 'success':
+                existing.score += 1; // Small reward for successful delivery
+                break;
+        }
+
+        // Keep score within bounds
+        existing.score = Math.max(0, Math.min(100, existing.score));
+
+        this.domainReputation.set(domainLower, existing);
+        await this.saveDomainReputation();
+    }
+
+    // Get domain statistics
+    getDomainStats(domain) {
+        const domainLower = domain.toLowerCase();
+        return this.domainReputation.get(domainLower) || null;
+    }
+
+    // Get email bounce history
+    getEmailBounceHistory(email) {
+        const emailLower = email.toLowerCase();
+        return this.bounceHistory.get(emailLower) || null;
+    }
+
+    // Check if email is blacklisted
+    isBlacklisted(email) {
+        return this.blacklist.has(email.toLowerCase());
+    }
+
+    // Remove from blacklist (manual override)
+    async removeFromBlacklist(email, reason = 'Manual removal') {
+        const emailLower = email.toLowerCase();
+        const removed = this.blacklist.delete(emailLower);
+        
+        if (removed) {
+            console.log(`Removed from blacklist: ${emailLower} (${reason})`);
+            await this.saveBlacklist();
+        }
+        
+        return removed;
+    }
+
+    // Save methods
+    async saveBlacklist() {
+        try {
+            const blacklistArray = Array.from(this.blacklist);
+            await fs.writeFile(this.blacklistFile, JSON.stringify(blacklistArray, null, 2));
+        } catch (error) {
+            console.error('Failed to save blacklist:', error);
+        }
+    }
+
+    async saveBounceHistory() {
+        try {
+            const bounceObj = Object.fromEntries(this.bounceHistory);
+            await fs.writeFile(this.bounceHistoryFile, JSON.stringify(bounceObj, null, 2));
+        } catch (error) {
+            console.error('Failed to save bounce history:', error);
+        }
+    }
+
+    async saveSpamComplaints() {
+        try {
+            const spamObj = Object.fromEntries(this.spamComplaints);
+            await fs.writeFile(this.spamComplaintsFile, JSON.stringify(spamObj, null, 2));
+        } catch (error) {
+            console.error('Failed to save spam complaints:', error);
+        }
+    }
+
+    async saveDomainReputation() {
+        try {
+            const reputationObj = Object.fromEntries(this.domainReputation);
+            await fs.writeFile(this.domainReputationFile, JSON.stringify(reputationObj, null, 2));
+        } catch (error) {
+            console.error('Failed to save domain reputation:', error);
+        }
+    }
+
+    // Cleanup old records
+    async cleanupOldRecords(daysToKeep = 90) {
+        const cutoffDate = new Date();
+        cutoffDate.setDate(cutoffDate.getDate() - daysToKeep);
+
+        let cleaned = 0;
+
+        // Clean bounce history
+        for (const [email, data] of this.bounceHistory.entries()) {
+            if (data.lastBounce && new Date(data.lastBounce) < cutoffDate && !data.permanentBounce) {
+                this.bounceHistory.delete(email);
+                cleaned++;
+            }
+        }
+
+        // Clean spam complaints (keep permanent records)
+        for (const [email, data] of this.spamComplaints.entries()) {
+            if (data.lastComplaint && new Date(data.lastComplaint) < cutoffDate) {
+                this.spamComplaints.delete(email);
+                cleaned++;
+            }
+        }
+
+        if (cleaned > 0) {
+            await this.saveBounceHistory();
+            await this.saveSpamComplaints();
+            console.log(`Cleaned up ${cleaned} old reputation records`);
+        }
+
+        return cleaned;
+    }
+
+    // Get statistics
+    getStats() {
+        return {
+            blacklisted: this.blacklist.size,
+            bounceHistory: this.bounceHistory.size,
+            spamComplaints: this.spamComplaints.size,
+            domainReputation: this.domainReputation.size,
+            timestamp: new Date().toISOString()
+        };
+    }
+}
+
+module.exports = ReputationEngine;

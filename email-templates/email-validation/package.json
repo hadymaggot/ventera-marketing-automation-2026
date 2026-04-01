@@ -1,0 +1,46 @@
+{
+  "name": "ultra-strict-email-validation",
+  "version": "1.0.0",
+  "description": "Ultra-strict email validation system untuk prevent Resend domain bans",
+  "main": "src/EmailValidator.js",
+  "scripts": {
+    "validate": "node scripts/validate-batch.js",
+    "monitor": "node scripts/monitor-campaigns.js",
+    "test": "node scripts/monitor-campaigns.js test",
+    "status": "node scripts/monitor-campaigns.js status",
+    "report": "node scripts/monitor-campaigns.js report",
+    "validate-kaskecil": "node scripts/validate-batch.js data/kaskecil-prospects.json --threshold 70",
+    "start": "npm run monitor"
+  },
+  "keywords": [
+    "email",
+    "validation",
+    "smtp",
+    "bounce",
+    "resend",
+    "indonesian",
+    "campaign",
+    "monitoring"
+  ],
+  "author": "Ventera AI",
+  "license": "MIT",
+  "dependencies": {
+    "dns": "^0.2.2"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "bin": {
+    "validate-emails": "./scripts/validate-batch.js",
+    "monitor-campaigns": "./scripts/monitor-campaigns.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ventera-ai/email-validation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ventera-ai/email-validation/issues"
+  },
+  "homepage": "https://github.com/ventera-ai/email-validation#readme"
+}
